@@ -1,181 +1,397 @@
-<!DOCTYPE HTML>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <title>Jaeho Shin</title>
-  
-  <meta name="author" content="Jaeho Shin">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  
-  <link rel="stylesheet" type="text/css" href="stylesheet.css">
-	<!-- <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌐</text></svg>"> -->
+  <title>Jaeho Shin</title>
+  <meta name="author" content="Jaeho Shin">
+  <meta name="description" content="Jaeho Shin, Ph.D. student in Robotics at the University of Michigan. Distributed optimization, probabilistic inference, robot learning, SLAM and state estimation.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2300274c%22/><text x=%2250%22 y=%2268%22 font-size=%2252%22 text-anchor=%22middle%22 fill=%22%23ffcb05%22 font-family=%22Georgia%22>JS</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
 </head>
-
 <body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:63%;vertical-align:middle">
-              <p style="text-align:center">
-                <name>Jaeho Shin</name>
-              </p>
-              <p> I am a Ph.D. student in <a href="https://ssi.robotics.umich.edu/"> SSI lab</a> and <a href="https://curly.engin.umich.edu/"> CURLY</a> of <a href="https://robotics.umich.edu/"> Michigan Robotics</a>, co-advised by Prof. <a href="https://www.tianyulun.com/"> Yulun Tian</a>, and Prof. <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/"> Maani Ghaffari</a>. 
-                Prior to my Ph.D. program, I completed my Bachelor's and Master's degree in <a href="https://me.snu.ac.kr/en/">SNU</a>, advised by Prof. <a href="https://ayoungk.github.io/">Ayoung Kim</a> leading <a href="https://rpm.snu.ac.kr/"> RPM Robotics Lab</a>.
-              </p>
 
-              <p></p>
-              <p>
-                My research interets are Simultaneous Localization and Mapping (SLAM), manifold and optimization, which involve scalable and trustworthy state estimation for robotic application. I am particularly working on general scene representation using geometric primitives and relevant downstream algorithms. 
-              </p>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">Jaeho Shin</a>
+    <a class="item" href="#news">News</a>
+    <a class="item" href="#publications">Publications</a>
+    <a class="item" href="#experience">Experience</a>
+    <a class="item" href="cv_jhshin.pdf">CV</a>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode"><i class="fa-solid fa-circle-half-stroke"></i></button>
+  </div>
+</nav>
 
-              <p style="text-align:center">
-                <a href="mailto:jaehos@umich.edu">Email</a> &nbsp/&nbsp
-                <a href="https://scholar.google.com/citations?user=jwq-rwMAAAAJ&hl=en&authuser=1">Google Scholar</a> &nbsp/&nbsp
-                <a href="https://github.com/joomeok">Github</a>&nbsp/&nbsp
-                <a href="cv_jhshin.pdf">CV</a>&nbsp/&nbsp
-                <a href="https://www.linkedin.com/in/jaeho-shin-599279207">Linkedin</a>
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <a href="images/profile.jpg"><img style="width:100%;max-width:100%" alt="profile photo" src="images/profile.jpg" class="hoverZoomLink"></a>
-            </td>
-          </tr>
-        <!-- </tbody></table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-            <td style="padding:20px;width:100%;vertical-align:middle">
-              <heading>Research</heading>
-              <p>
-              </p>
-            </td>
-          </tr>
-        </tbody></table> -->
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-				
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/grassmann.png" alt="transformers-see-better" width="160">
-            </td>
+<header class="hero" id="top">
+  <svg class="graph-bg" viewBox="0 0 1200 540" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+  <line x1="698" y1="42" x2="830" y2="39"/>
+  <line x1="830" y1="39" x2="930" y2="43"/>
+  <line x1="930" y1="43" x2="1034" y2="40"/>
+  <line x1="930" y1="43" x2="937" y2="145"/>
+  <line x1="1034" y1="40" x2="1165" y2="49"/>
+  <line x1="1034" y1="40" x2="1062" y2="175"/>
+  <line x1="1165" y1="49" x2="1166" y2="164"/>
+  <line x1="685" y1="154" x2="800" y2="170"/>
+  <line x1="685" y1="154" x2="688" y2="264"/>
+  <line x1="800" y1="170" x2="937" y2="145"/>
+  <line x1="800" y1="170" x2="816" y2="266"/>
+  <line x1="937" y1="145" x2="1062" y2="175"/>
+  <line x1="937" y1="145" x2="919" y2="272"/>
+  <line x1="1062" y1="175" x2="1028" y2="279"/>
+  <line x1="1166" y1="164" x2="1158" y2="291"/>
+  <line x1="688" y1="264" x2="701" y2="404"/>
+  <line x1="816" y1="266" x2="919" y2="272"/>
+  <line x1="816" y1="266" x2="815" y2="405"/>
+  <line x1="919" y1="272" x2="1028" y2="279"/>
+  <line x1="1028" y1="279" x2="1158" y2="291"/>
+  <line x1="1158" y1="291" x2="1172" y2="407"/>
+  <line x1="701" y1="404" x2="815" y2="405"/>
+  <line x1="701" y1="404" x2="693" y2="506"/>
+  <line x1="815" y1="405" x2="807" y2="501"/>
+  <line x1="928" y1="393" x2="1063" y2="416"/>
+  <line x1="928" y1="393" x2="940" y2="512"/>
+  <line x1="1063" y1="416" x2="1172" y2="407"/>
+  <line x1="1063" y1="416" x2="1057" y2="511"/>
+  <line x1="1172" y1="407" x2="1176" y2="526"/>
+  <line x1="693" y1="506" x2="807" y2="501"/>
+  <line x1="807" y1="501" x2="940" y2="512"/>
+  <line x1="940" y1="512" x2="1057" y2="511"/>
+  <line x1="1057" y1="511" x2="1176" y2="526"/>
+  <rect class="fac" x="758" y="34" width="12" height="12" rx="2"/>
+  <rect class="fac" x="874" y="35" width="12" height="12" rx="2"/>
+  <rect class="fac" x="976" y="36" width="12" height="12" rx="2"/>
+  <rect class="fac" x="928" y="88" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1093" y="39" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1042" y="102" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1159" y="101" width="12" height="12" rx="2"/>
+  <rect class="fac" x="737" y="156" width="12" height="12" rx="2"/>
+  <rect class="fac" x="681" y="203" width="12" height="12" rx="2"/>
+  <rect class="fac" x="863" y="152" width="12" height="12" rx="2"/>
+  <rect class="fac" x="802" y="212" width="12" height="12" rx="2"/>
+  <rect class="fac" x="994" y="154" width="12" height="12" rx="2"/>
+  <rect class="fac" x="922" y="203" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1039" y="221" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1156" y="221" width="12" height="12" rx="2"/>
+  <rect class="fac" x="688" y="328" width="12" height="12" rx="2"/>
+  <rect class="fac" x="861" y="263" width="12" height="12" rx="2"/>
+  <rect class="fac" x="810" y="330" width="12" height="12" rx="2"/>
+  <rect class="fac" x="967" y="269" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1087" y="279" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1159" y="343" width="12" height="12" rx="2"/>
+  <rect class="fac" x="752" y="399" width="12" height="12" rx="2"/>
+  <rect class="fac" x="691" y="449" width="12" height="12" rx="2"/>
+  <rect class="fac" x="805" y="447" width="12" height="12" rx="2"/>
+  <rect class="fac" x="990" y="398" width="12" height="12" rx="2"/>
+  <rect class="fac" x="928" y="446" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1112" y="405" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1054" y="458" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1168" y="460" width="12" height="12" rx="2"/>
+  <rect class="fac" x="744" y="498" width="12" height="12" rx="2"/>
+  <rect class="fac" x="867" y="501" width="12" height="12" rx="2"/>
+  <rect class="fac" x="993" y="506" width="12" height="12" rx="2"/>
+  <rect class="fac" x="1111" y="513" width="12" height="12" rx="2"/>
+  <circle class="var" cx="698" cy="42" r="10"/>
+  <circle class="var" cx="830" cy="39" r="10"/>
+  <circle class="var" cx="930" cy="43" r="10"/>
+  <circle class="var" cx="1034" cy="40" r="10"/>
+  <circle class="var" cx="1165" cy="49" r="10"/>
+  <circle class="var" cx="685" cy="154" r="10"/>
+  <circle class="var" cx="800" cy="170" r="10"/>
+  <circle class="var" cx="937" cy="145" r="10"/>
+  <circle class="var" cx="1062" cy="175" r="10"/>
+  <circle class="var" cx="1166" cy="164" r="10"/>
+  <circle class="var" cx="688" cy="264" r="10"/>
+  <circle class="var" cx="816" cy="266" r="10"/>
+  <circle class="var" cx="919" cy="272" r="10"/>
+  <circle class="var" cx="1028" cy="279" r="10"/>
+  <circle class="var" cx="1158" cy="291" r="10"/>
+  <circle class="var" cx="701" cy="404" r="10"/>
+  <circle class="var" cx="815" cy="405" r="10"/>
+  <circle class="var" cx="928" cy="393" r="10"/>
+  <circle class="var" cx="1063" cy="416" r="10"/>
+  <circle class="var" cx="1172" cy="407" r="10"/>
+  <circle class="var" cx="693" cy="506" r="10"/>
+  <circle class="var" cx="807" cy="501" r="10"/>
+  <circle class="var" cx="940" cy="512" r="10"/>
+  <circle class="var" cx="1057" cy="511" r="10"/>
+  <circle class="var" cx="1176" cy="526" r="10"/>
+  <circle class="msg" r="4.5"><animateMotion dur="2.8s" begin="0.8s" repeatCount="indefinite" path="M698,42 L830,39"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.4s" begin="1.9s" repeatCount="indefinite" path="M1034,40 L930,43"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.6s" begin="1.6s" repeatCount="indefinite" path="M1034,40 L1165,49"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="2.9s" begin="2.5s" repeatCount="indefinite" path="M1166,164 L1165,49"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.2s" begin="1.1s" repeatCount="indefinite" path="M685,154 L688,264"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.0s" begin="1.3s" repeatCount="indefinite" path="M816,266 L800,170"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.5s" begin="3.0s" repeatCount="indefinite" path="M937,145 L919,272"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.0s" begin="1.0s" repeatCount="indefinite" path="M1158,291 L1166,164"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.0s" begin="0.2s" repeatCount="indefinite" path="M816,266 L919,272"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.2s" begin="0.7s" repeatCount="indefinite" path="M1028,279 L919,272"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.8s" begin="1.8s" repeatCount="indefinite" path="M1158,291 L1172,407"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.1s" begin="2.9s" repeatCount="indefinite" path="M693,506 L701,404"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.0s" begin="2.6s" repeatCount="indefinite" path="M928,393 L1063,416"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.0s" begin="1.7s" repeatCount="indefinite" path="M1172,407 L1063,416"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.2s" begin="1.1s" repeatCount="indefinite" path="M1172,407 L1176,526"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="4.5s" begin="3.2s" repeatCount="indefinite" path="M940,512 L807,501"/></circle>
+  <circle class="msg" r="4.5"><animateMotion dur="3.3s" begin="3.5s" repeatCount="indefinite" path="M1057,511 L1176,526"/></circle>
+  </svg>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Ph.D. Student · Michigan Robotics</span>
+      <h1>Jaeho Shin</h1>
+      <p>
+        I am a Ph.D. student in Robotics at the <strong>University of Michigan</strong>, co-advised by
+        Prof. <a href="https://www.tianyulun.com/">Yulun Tian</a> (<a href="https://ssi.robotics.umich.edu/">SSI Lab</a>) and
+        Prof. <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a> (<a href="https://curly.engin.umich.edu/">CURLY</a>).
+        Before Michigan, I received my B.S. and M.S. in Mechanical Engineering from <strong>Seoul National University</strong>,
+        advised by Prof. <a href="https://ayoungk.github.io/">Ayoung Kim</a> at the <a href="https://rpm.snu.ac.kr/">RPM Robotics Lab</a>.
+      </p>
+      <p>
+        I work on distributed algorithms for scalable autonomy, where intelligent behavior emerges from local
+        computation and communication. My research spans distributed optimization, probabilistic inference, and
+        learning, with applications to state estimation, planning, and decision-making under uncertainty.
+        My broader goal is to develop autonomous systems that can reason, learn, and act efficiently through
+        decentralized computation and interaction.
+      </p>
+      <ul class="chips">
+        <li>Distributed Optimization</li>
+        <li>Probabilistic Inference</li>
+        <li>Robot Learning</li>
+        <li>SLAM &amp; State Estimation</li>
+      </ul>
+      <div class="links">
+        <a class="btn primary" href="mailto:jaehos@umich.edu"><i class="fa-regular fa-envelope"></i>Email</a>
+        <a class="btn" href="https://scholar.google.com/citations?user=jwq-rwMAAAAJ&amp;hl=en"><i class="ai ai-google-scholar"></i>Scholar</a>
+        <a class="btn" href="https://github.com/joomeok"><i class="fa-brands fa-github"></i>GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/jaeho-shin-599279207"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
+        <a class="btn" href="cv_jhshin.pdf"><i class="fa-regular fa-file-lines"></i>CV</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="images/profile.webp" alt="Photo of Jaeho Shin" width="720" height="900">
+    </div>
+  </div>
+</header>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://github.com/joomeok/GrassmannRegistration">
-                <span class="papertitle">Registration beyond Points: General Affine Subspace Alignment via Geodesic Distance on Grassmann Manifold</span>
-            </a>
-            <br>
-            <strong>Jaeho Shin</strong>,
-            <a href="https://hyeonjaegil.github.io/">Hyeonjae Gil</a>
-            Junwoo Jang,
-            <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a>,
-            <a href="https://ayoungk.github.io/">Ayoung Kim</a>,
-            <br>
-            <em>ICCV</em>, 2025 &nbsp <font color="red"><strong>(highlight paper)</strong></font>
-            <br>
-            <a href="https://github.com/joomeok/GrassmannRegistration">code</a>
-            /
-            <a href="https://arxiv.org/abs/2507.17998">arXiv</a>
-            <p></p>
-            <p>
-            The first registration algorithm for geometric primitives with geodesic distance on Grassmann manifold. 
-            </p>
-            </td>
-          </tr>
+<main class="wrap">
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/pelical.png" alt="transformers-see-better" width="160">
-            </td>
+  <section id="news">
+    <h2>News<span class="dot">.</span></h2>
+    <ul class="news">
+      <li><time>2026</time><div><span class="tag">DeepCORD</span> accepted to <b>CoRL 2026</b>.</div></li>
+      <li><time>2026</time><div><span class="tag">CORD</span> published at <b>RSS 2026</b>.</div></li>
+      <li><time>2026</time><div><span class="tag">RoEL</span> accepted to <b>IEEE T-RO</b>.</div></li>
+      <li><time>Winter 2026</time><div>Graduate Student Instructor for ROB 430 / ROB 599-430.</div></li>
+      <li><time>Aug 2025</time><div>Started my Ph.D. in Robotics at the University of Michigan.</div></li>
+      <li><time>2025</time><div><span class="tag">Registration beyond Points</span> selected as an <b>ICCV 2025 Highlight</b>.</div></li>
+    </ul>
+  </section>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://github.com/joomeok/PeLiCal">
-                <span class="papertitle">Pelical: Targetless extrinsic calibration via penetrating lines for rgb-d cameras with limited co-visibility</span>
-            </a>
-            <br>
-            <strong>Jaeho Shin</strong>,
-            Seungsang Yun,
-            <a href="https://ayoungk.github.io/">Ayoung Kim</a>,
-            <br>
-            <em>ICRA</em>, 2024
-            <br>
-            <a href="https://github.com/joomeok/PeLiCal">code</a>
-            /
-            <a href="https://arxiv.org/abs/2404.13949">arXiv</a>
-            <p></p>
-            <p>
-            Online extrinsic calibration algorithm using 3D lines for RGB-D cameras regardless of overlapped view area.
-            </p>
-            </td>
-          </tr>
+  <section id="publications">
+    <div class="pub-head">
+      <h2>Publications<span class="dot">.</span></h2>
+      <div class="filter" role="group" aria-label="Filter publications">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="first" aria-pressed="false">First-author</button>
+      </div>
+    </div>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/kros.png" alt="transformers-see-better" width="160">
-            </td>
+    <div class="pubs">
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
-                <span class="papertitle">Infrared Visual Inertial Odometry via Gaussian Mixture Model Approximation of Thermal Image Histogram</span>
-            <br>
-            <strong>Jaeho Shin</strong>,
-            <a href="https://myunghwanjeon.github.io/">Myung-Hwan Jeon</a>,
-            <a href="https://ayoungk.github.io/">Ayoung Kim</a>,
-            <br>
-            <em>The Journal of Korea Robotics Society</em>, 2023
-            <br>
-            <a href="https://arxiv.org/abs/2404.13949">arXiv</a>
-            <p></p>
-            <p>
-            Infrared visual inertial odometry algorithm with adaptive 8-bit conversion of infrared images.
-            </p>
-            </td>
-          </tr>
+      <article class="pub" data-first="1">
+        <div class="teaser placeholder" aria-hidden="true">
+          <svg viewBox="0 0 240 150" fill="none">
+            <path d="M20 70 C 40 70, 45 30, 58 30 S 72 62, 82 62 S 94 40, 104 40 S 118 70, 130 70" stroke="var(--accent)" stroke-width="2.4"/>
+            <path d="M120 70 C 138 70, 146 46, 160 46 S 170 24, 182 24 S 200 70, 220 70" stroke="var(--maize)" stroke-width="2.4"/>
+            <line x1="40" y1="110" x2="200" y2="110" stroke="var(--accent)" stroke-opacity=".5" stroke-width="2"/>
+            <circle cx="40" cy="110" r="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.4"/>
+            <rect x="73" y="103" width="14" height="14" fill="var(--accent)"/>
+            <circle cx="120" cy="110" r="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.4"/>
+            <rect x="153" y="103" width="14" height="14" fill="var(--accent)"/>
+            <circle cx="200" cy="110" r="11" fill="var(--surface)" stroke="var(--accent)" stroke-width="2.4"/>
+          </svg>
+        </div>
+        <div>
+          <div class="badges"><span class="badge review">Under review</span></div>
+          <h3>LatentBP: Learning Latent Message Space for Non-Gaussian Belief Propagation</h3>
+          <p class="authors"><b>Jaeho Shin</b>, Kaito Iwasaki, <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a>, <a href="https://www.tianyulun.com/">Yulun Tian</a></p>
+          <p class="tldr">Non-Gaussian belief propagation with learned message representations, enabling efficient message updates linear in the number of samples.</p>
+        </div>
+      </article>
 
-          <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <img src="images/discocal.png" alt="transformers-see-better" width="160">
-            </td>
+      <article class="pub" data-first="1">
+        <div class="teaser"><img src="images/deepcord.webp" alt="DeepCORD teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">CoRL 2026</span></div>
+          <h3><a href="https://arxiv.org/abs/2607.08735">Learning Adaptive Solvers for Distributed Factor Graph Optimization on Matrix Lie Groups</a></h3>
+          <p class="authors"><b>Jaeho Shin</b>, <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a>, <a href="https://www.tianyulun.com/">Yulun Tian</a></p>
+          <p class="tldr">A learned distributed solver that adapts optimization dynamics to the problem state and communication conditions.</p>
+          <div class="plinks">
+            <a href="https://arxiv.org/abs/2607.08735"><i class="ai ai-arxiv"></i>arXiv</a>
+          </div>
+        </div>
+      </article>
 
-            <td style="padding:20px;width:75%;vertical-align:middle">
-            <a href="https://github.com/chaehyeonsong/discocal">
-                <span class="papertitle">Unbiased Estimator for Distorted Conics in Camera Calibration</span>
-            </a>
-            <br>
-            <a href="https://chaehyeonsong.github.io/">Chaehyeon Song</a>,
-            <strong>Jaeho Shin</strong>,
-            <a href="https://myunghwanjeon.github.io/">Myung-Hwan Jeon</a>,
-            <a href="https://sites.google.com/view/snu-rvlab/people/jwlim?authuser=0">Jongwoo Lim</a>,
-            <a href="https://ayoungk.github.io/">Ayoung Kim</a>,
-            <br>
-            <em>CVPR</em>, 2024 &nbsp <font color="red"><strong>(highlight paper)</strong></font>
-            <br>
-            <a href="https://www.youtube.com/watch?v=0cCAfSs4It4&list=PL0HD27BSigfj6xfsihQs7O1xa83YAw-Rf">video</a>
-            /
-            <a href="https://github.com/chaehyeonsong/discocal">code</a>
-            /
-            <a href="https://arxiv.org/abs/2403.04583">arXiv</a>
-            <p></p>
-            <p>
-            The first analytic solution describing projected conic features under polynomial distortion
-            </p>
-            </td>
-          </tr>
+      <article class="pub" data-first="1">
+        <div class="teaser"><img src="images/cord.webp" alt="CORD teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">RSS 2026</span></div>
+          <h3><a href="https://roboticsproceedings.org/rss22/p032.html">Distributed Pose Graph Optimization via Continuous Riemannian Dynamics</a></h3>
+          <p class="authors"><b>Jaeho Shin</b>, <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a>, <a href="https://www.tianyulun.com/">Yulun Tian</a></p>
+          <p class="tldr">Pose graph optimization as second-order Riemannian dynamics on Lie groups, scalable under delayed and asynchronous communication.</p>
+          <div class="plinks">
+            <a href="https://roboticsproceedings.org/rss22/p032.html"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+            <a href="https://arxiv.org/abs/2605.11210"><i class="ai ai-arxiv"></i>arXiv</a>
+          </div>
+        </div>
+      </article>
 
+      <article class="pub">
+        <div class="teaser"><img src="images/roel.webp" alt="RoEL teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">T-RO 2026</span></div>
+          <h3><a href="https://gwangtak.github.io/roel">RoEL: Robust Event-based 3D Line Reconstruction</a></h3>
+          <p class="authors">Gwangtak Bae, <b>Jaeho Shin</b>, Seunggu Kang, Junho Kim, <a href="https://ayoungk.github.io/">Ayoung Kim</a>, Young Min Kim</p>
+          <p class="tldr">A noise-robust pipeline for 3D line reconstruction from event cameras, with lines refined by a Grassmann-distance cost.</p>
+          <div class="plinks">
+            <a href="https://gwangtak.github.io/roel"><i class="fa-solid fa-globe"></i>Project</a>
+            <a href="https://arxiv.org/abs/2602.18258"><i class="ai ai-arxiv"></i>arXiv</a>
+          </div>
+        </div>
+      </article>
 
+      <article class="pub" data-first="1">
+        <div class="teaser"><img src="images/grassmann.webp" alt="Grassmann registration teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">ICCV 2025</span><span class="badge hl">Highlight</span></div>
+          <h3><a href="https://arxiv.org/abs/2507.17998">Registration beyond Points: General Affine Subspace Alignment via Geodesic Distance on Grassmann Manifold</a></h3>
+          <p class="authors"><b>Jaeho Shin</b>, <a href="https://hyeonjaegil.github.io/">Hyeonjae Gil</a>, Junwoo Jang, <a href="https://robotics.umich.edu/people/faculty/maani-ghaffari/">Maani Ghaffari</a>, <a href="https://ayoungk.github.io/">Ayoung Kim</a></p>
+          <p class="tldr">The first registration algorithm for geometric primitives with geodesic distance on the Grassmann manifold.</p>
+          <div class="plinks">
+            <a href="https://arxiv.org/abs/2507.17998"><i class="ai ai-arxiv"></i>arXiv</a>
+            <a href="https://github.com/joomeok/GrassmannRegistration"><i class="fa-brands fa-github"></i>Code</a>
+          </div>
+        </div>
+      </article>
 
-        </tbody></table>
+      <article class="pub">
+        <div class="teaser"><img src="images/multirgbd.webp" alt="Multi-RGB-D inertial odometry teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">RA-L 2025</span></div>
+          <h3><a href="https://doi.org/10.1109/LRA.2025.3601033">The More the Better? Confidence-Driven Residual Weighting and Depth Fusion for Multi-RGB-D Inertial Odometry</a></h3>
+          <p class="authors">Seungsang Yun, <b>Jaeho Shin</b>, Jaekwang Cha, <a href="https://ayoungk.github.io/">Ayoung Kim</a></p>
+          <p class="tldr">Multi-RGB-D inertial odometry with confidence-driven residual weighting and depth fusion.</p>
+          <div class="plinks">
+            <a href="https://doi.org/10.1109/LRA.2025.3601033"><i class="fa-regular fa-file-pdf"></i>Paper</a>
+            <a href="https://github.com/seungsang07/multi-rgbd-inertial-dataset"><i class="fa-solid fa-database"></i>Dataset</a>
+          </div>
+        </div>
+      </article>
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr>
-            <td style="padding:0px">
-              <br>
-              <p style="text-align:right;font-size:small;">
-                <a href="https://github.com/jonbarron/jonbarron_website">Template by Jon Barron.</a>
-             </p>
-            </td>
-          </tr>
-        </tbody></table>
-      </td>
-    </tr>
-  </table>
+      <article class="pub">
+        <div class="teaser"><img src="images/discocal.webp" alt="DiscoCal teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">CVPR 2024</span><span class="badge hl">Highlight</span></div>
+          <h3><a href="https://github.com/chaehyeonsong/discocal">Unbiased Estimator for Distorted Conics in Camera Calibration</a></h3>
+          <p class="authors"><a href="https://chaehyeonsong.github.io/">Chaehyeon Song</a>, <b>Jaeho Shin</b>, <a href="https://myunghwanjeon.github.io/">Myung-Hwan Jeon</a>, <a href="https://sites.google.com/view/snu-rvlab/people/jwlim">Jongwoo Lim</a>, <a href="https://ayoungk.github.io/">Ayoung Kim</a></p>
+          <p class="tldr">The first analytic solution describing projected conic features under polynomial distortion.</p>
+          <div class="plinks">
+            <a href="https://arxiv.org/abs/2403.04583"><i class="ai ai-arxiv"></i>arXiv</a>
+            <a href="https://github.com/chaehyeonsong/discocal"><i class="fa-brands fa-github"></i>Code</a>
+            <a href="https://www.youtube.com/watch?v=0cCAfSs4It4&amp;list=PL0HD27BSigfj6xfsihQs7O1xa83YAw-Rf"><i class="fa-brands fa-youtube"></i>Video</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub" data-first="1">
+        <div class="teaser"><img src="images/pelical.webp" alt="PeLiCal teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">ICRA 2024</span></div>
+          <h3><a href="https://arxiv.org/abs/2404.13949">PeLiCal: Targetless Extrinsic Calibration via Penetrating Lines for RGB-D Cameras with Limited Co-visibility</a></h3>
+          <p class="authors"><b>Jaeho Shin</b>, Seungsang Yun, <a href="https://ayoungk.github.io/">Ayoung Kim</a></p>
+          <p class="tldr">Online extrinsic calibration of RGB-D cameras using 3D lines, regardless of how much their views overlap.</p>
+          <div class="plinks">
+            <a href="https://arxiv.org/abs/2404.13949"><i class="ai ai-arxiv"></i>arXiv</a>
+            <a href="https://github.com/joomeok/PeLiCal"><i class="fa-brands fa-github"></i>Code</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="pub">
+        <div class="teaser"><img src="images/transpose.webp" alt="TRansPose teaser" loading="lazy"></div>
+        <div>
+          <div class="badges"><span class="badge">IJRR 2024</span></div>
+          <h3><a href="https://sites.google.com/view/transpose-dataset">TRansPose: Large-Scale Multispectral Dataset for Transparent Object</a></h3>
+          <p class="authors">Jeongyun Kim, <a href="https://myunghwanjeon.github.io/">Myung-Hwan Jeon</a>, Sangwoo Jung, Wooseong Yang, Minwoo Jung, <b>Jaeho Shin</b>, <a href="https://ayoungk.github.io/">Ayoung Kim</a></p>
+          <p class="tldr">A large-scale RGB-D and thermal infrared dataset for transparent objects.</p>
+          <div class="plinks">
+            <a href="https://sites.google.com/view/transpose-dataset"><i class="fa-solid fa-globe"></i>Project</a>
+            <a href="https://arxiv.org/abs/2307.05016"><i class="ai ai-arxiv"></i>arXiv</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="cols">
+      <div>
+        <h2>Education<span class="dot">.</span></h2>
+        <ul class="timeline">
+          <li><div class="d">Aug 2025 – Present</div><div class="t">University of Michigan</div><div class="s">Ph.D. in Robotics · advised by Prof. Yulun Tian and Prof. Maani Ghaffari</div></li>
+          <li><div class="d">Mar 2023 – Aug 2025</div><div class="t">Seoul National University</div><div class="s">M.S. in Mechanical Engineering · advised by Prof. Ayoung Kim</div></li>
+          <li><div class="d">Mar 2017 – Feb 2023</div><div class="t">Seoul National University</div><div class="s">B.S. in Mechanical Engineering · Summa Cum Laude</div></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Teaching &amp; Service<span class="dot">.</span></h2>
+        <ul class="timeline">
+          <li><div class="d">Winter 2026 · Fall 2025</div><div class="t">Graduate Student Instructor, University of Michigan</div><div class="s">ROB 430 / ROB 599-430 (Winter 2026) · ROB 320 (Fall 2025)</div></li>
+          <li><div class="d">Summer 2023</div><div class="t">UROP Mentor, Seoul National University</div><div class="s">Multi-camera UGV localization and mapping project</div></li>
+          <li><div class="d">Reviewer</div><div class="t">IEEE T-RO, IEEE RA-L, IROS, ICRA, CoRL</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jaeho Shin</span>
+    <span>Last updated December 2026</span>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById("themeBtn");
+    btn.addEventListener("click", function () {
+      var root = document.documentElement;
+      var cur = root.getAttribute("data-theme") ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      var next = cur === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { localStorage.setItem("theme", next); } catch (e) {}
+    });
+    var buttons = document.querySelectorAll(".filter button");
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        buttons.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        var firstOnly = b.dataset.filter === "first";
+        document.querySelectorAll(".pub").forEach(function (p) {
+          p.classList.toggle("hidden", firstOnly && p.dataset.first !== "1");
+        });
+      });
+    });
+  })();
+</script>
 </body>
-
 </html>
